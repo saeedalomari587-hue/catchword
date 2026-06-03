@@ -177,7 +177,7 @@ async function api(path, method, body) {
   var opts = {
     method: method,
     headers: {
-      "Content-Type": "application/json"
+     "Content-Type": "application/json", "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ2aGxtenhwamdvYWhqZmZveGJkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA0ODkzODAsImV4cCI6MjA5NjA2NTM4MH0.p8dSwCXVSJqY47G-G1f2arJGII8LX370VIPPsx425Vg", "apikey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ2aGxtenhwamdvYWhqZmZveGJkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA0ODkzODAsImV4cCI6MjA5NjA2NTM4MH0.p8dSwCXVSJqY47G-G1f2arJGII8LX370VIPPsx425Vg"
     }
   };
   if (body) opts.body = JSON.stringify(body);
