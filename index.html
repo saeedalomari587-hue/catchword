@@ -505,7 +505,8 @@ function SetupScreen({
     setErr("");
     var full = url.trim().replace(/\/$/, "") + "/functions/v1/catchword";
     try {
-      var res = await fetch(full + "/settings");
+      var ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ2aGxtenhwamdvYWhqZmZveGJkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA0ODkzODAsImV4cCI6MjA5NjA2NTM4MH0.p8dSwCXVSJqY47G-G1f2arJGII8LX370VIPPsx425Vg";
+      var res = await fetch(full + "/settings", { headers: { "Authorization": "Bearer " + ANON_KEY, "apikey": ANON_KEY } });
       if (!res.ok) throw new Error("" + res.status);
       setApiUrl(full);
       API = full;
